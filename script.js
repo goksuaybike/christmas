@@ -597,10 +597,13 @@ function setMusic(on) {
 }
 
 playButton.addEventListener("click", () => setMusic(player.hidden));
-$("heroMusic").addEventListener("click", () => {
-    setMusic(true);
-    $("music").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
-});
+const heroMusic = $("heroMusic");
+if (heroMusic) {
+    heroMusic.addEventListener("click", () => {
+        setMusic(true);
+        $("music").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+    });
+}
 
 /* =====================================================
    9. KAR
