@@ -22,18 +22,18 @@ Anlatınca kulağa sade geliyor, biliyorum. Ama ben o geceyi hâlâ bütün sıc
 Belki sen ayrıntıları benden farklı hatırlıyorsundur. Bir gün bana kendi anlattığın hâlini de dinlet.`
     },
     {
-        title: "Yanağındaki Yerim",
+        title: "2. Yılbaşımız",
         feeling: "ikinci yılbaşımız",
         date: "31 Aralık 2025",
         photo: "memory-02.jpeg",
-        letter: `Senin yanağında yerimi bulduğum ikinci yılbaşımızdı. Bu kez kutlamamızın adresi EspressoLab'di. Birlikte kahve içip tatlı yemiştik.
+        letter: `EspressoLab’de birlikte kahve içip tatlı yemiştik.
 
 Belki dışarıdan bakınca küçücük bir yılbaşı planı gibi görünüyor ama benim için o günün güzelliği tam da buydu. Yanımda sen vardın; kahvemiz, tatlımız ve birlikte geçirdiğimiz birkaç güzel saat...
 
 Bir yıl daha seninle bitirmiş olmak, yeni yıla yine yan yana girmek çok güzeldi. Umarım böyle hatırlayacağımız daha nice yılbaşımız olur.`
     },
     {
-        title: "Küçük Şeyler",
+        title: "Sevgililer Günümüz",
         feeling: "İzmir'de bir Sevgililer Günü",
         date: "14 Şubat 2026",
         photo: "memory-03.jpeg",
@@ -44,7 +44,7 @@ Bir de Sevgililer Günü çiçeklerin vardı... O kadar güzel bir çiçek almı
 O gün bana, bazen en güzel hediyenin birinin seni görmek için kilometrelerce yol gelmesi olduğunu hatırlattın. Çiçek biraz hapşırtmış olabilir ama hatırası hep güzel kaldı.`
     },
     {
-        title: "Cebimde Sen",
+        title: "Erasmus Günleri",
         feeling: "uzaklarda bile yanımda",
         date: "25 Nisan 2026",
         photo: "memory-04.jpeg",
@@ -55,7 +55,7 @@ Yeni bir şehirde, bilmediğim bir sokakta ya da güzel bir manzaraya karşı du
 Yanımda olamadığın günlerde bile seni küçük bir dokunuşla yanımda taşıyabilmek güzeldi. Bir sürü yer gördüm ama her yerde aklımın bir köşesinde sen vardın.`
     },
     {
-        title: "Yan Koltuk",
+        title: "İlk Arabamız (Kiralık)",
         feeling: "yolun en güzel yanı",
         date: "17 Temmuz 2026",
         photo: "memory-05.jpeg",
@@ -66,18 +66,18 @@ Sonra Muğla yolları başladı. Arabayla gezmek, camdan dışarı bakmak, birli
 O günlerde en sevdiğim şeylerden biri, uzun zamandır hayalini kurduğum o basit şeye yeniden kavuşmaktı: seninle yan yana olmak. İyi ki geldin, iyi ki beni aldın ve iyi ki o yollara birlikte çıktık.`
     },
     {
-        title: "Deniz ve Sen",
+        title: "Muğla Tatilimiz",
         feeling: "beş ay sonra yeniden",
         date: "18 Temmuz 2026",
         photo: "memory-06.jpeg",
         letter: `Erasmus'tan döndükten sonra beni tatile götürmüştün. Seni beş ay sonra ilk kez görecektim; otogarda elinde çiçeklerle beni bekliyordun. Sana kavuştuğum o anı unutamam.
 
-Muğla'da araba kiraladık, birlikte gezdik, yeni yerler gördük. Gecenin bir vakti Marmaris'te denize girmemiz de tatilin en unutulmaz anlarından biri oldu. Biraz spontane, biraz çılgın ama tam da bizim sevdiğimiz gibiydi.
+Muğla'da araba kiraladık, birlikte gezdik, yeni yerler gördük. Gecenin bir vakti Marmaris'te denize girmemiz de tatilin en unutulmaz anlarından biri oldu. Biraz spontane ama tam da bizim sevdiğimiz gibiydi.
 
 Beş ay boyunca biriktirdiğim özlem, o tatilde yerini kahkahalara, sarılmalara ve birlikte geçirdiğimiz güzel günlere bıraktı. Deniz güzeldi ama benim için tatilin en güzel tarafı senin yeniden yanımda olmandı.`
     },
     {
-        title: "O Göz Kırpma",
+        title: "ODTÜ Vişnelik",
         feeling: "yeniden biz",
         date: "18 Ekim 2026",
         photo: "memory-07.jpeg",
@@ -90,7 +90,7 @@ Konserin, yolun, o günün heyecanının hepsi birbirine karışmıştı. Bir s�
 O fotoğraftaki göz kırpmanı gördükçe o günkü mutluluğum aklıma geliyor. İyi ki o gün yeniden biz olduk.`
     },
     {
-        title: "Sana Bakarken",
+        title: "Sıradan Günlerimiz",
         feeling: "birlikte geçen sıradan günler",
         date: "19 Kasım 2026",
         photo: "memory-08.jpeg",
@@ -101,7 +101,7 @@ Bazen sevgili gibi, bazen iki yakın arkadaş gibi takılıyorduk. Birlikte gül
 Sanırım en sevdiğim şeylerden biri de bu: seninle yalnızca özel günleri değil, sıradan günleri de paylaşabilmek. Birlikte geçirdiğimiz o küçük zamanlar benim için düşündüğünden çok daha değerli.`
     },
     {
-        title: "Bizim Ağacımız",
+        title: "İlk Sinemamız",
         feeling: "ilk sinemamız",
         date: "6 Aralık 2026",
         photo: "memory-09.jpeg",
