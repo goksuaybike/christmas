@@ -582,8 +582,8 @@ const player = $("player");
 function setMusic(on) {
     if (on && !player.firstChild) {
         const frame = document.createElement("iframe");
-        frame.src = "https://www.youtube-nocookie.com/embed/oAlnrYoLMaI?autoplay=1&playsinline=1&rel=0";
-        frame.title = "Sertab Erener - Tesadüf Aşk";
+        frame.src = "https://www.youtube-nocookie.com/embed/uvbg0l9SpUA?autoplay=1&playsinline=1&rel=0";
+        frame.title = "Flört - Manolya";
         frame.allow = "autoplay; encrypted-media; picture-in-picture";
         frame.allowFullscreen = true;
         frame.referrerPolicy = "strict-origin-when-cross-origin";
