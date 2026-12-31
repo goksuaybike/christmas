@@ -130,7 +130,7 @@ Seninle böyle nice sıradan ama benim için çok özel günlere.`
 const starMemory = {
     title: "3. Yılbaşımız?",
     feeling: "son mektup senden",
-    date: "Üçüncü yılbaşımıza...",
+    date: "31 Aralık 2026",
     photo: "memory-11.jpeg",
     special: true,
     letter: `İki yılbaşı geçti, şimdi üçüncüsündeyiz. Birlikte biriktirdiğimiz anılar, gülüşler ve yaşadığımız her şey için çok mutluyum.
@@ -483,7 +483,7 @@ function openMemory(memory, index, button) {
     opener = button;
 
     $("memoryTitle").textContent = memory.title;
-    $("memoryFeeling").textContent = memory.feeling;
+    if ($("memoryFeeling")) $("memoryFeeling").textContent = memory.feeling;
     $("memoryDate").textContent = memory.date || "Bizden bir gün";
     $("memoryPhoto").hidden = false;
     $("memoryPhoto").src = memory.photo;
