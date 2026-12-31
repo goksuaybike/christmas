@@ -1,375 +1,109 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#071713">
-
-    <title>Yeni Yılımız. ♥</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#06140f">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Yeni Yılımız ♥</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='28'>🎄</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- SNOW -->
-    <canvas id="snow"></canvas>
+    <canvas id="snow" aria-hidden="true"></canvas>
 
-    <div class="ambient-light"></div>
-
-    <!-- MAIN PAGE -->
-    <main id="home" class="home-page">
+    <main class="page">
 
         <header class="hero">
-            <span class="eyebrow">MİNİK YILBAŞI HEDİYEN</span>
-
+            <span class="eyebrow">Minik yılbaşı hediyen</span>
             <h1>Yeni Yılımız</h1>
-
             <p>Her süs bizden bir parça taşıyor...</p>
+            <button type="button" class="pill" id="heroMusic">♫&ensp;Önce şarkımızı aç</button>
         </header>
 
+        <section class="scene-wrap" aria-label="Anı ağacımız">
+            <div class="scene" id="scene">
+                <canvas id="tree" width="1200" height="1520" aria-hidden="true"></canvas>
+                <div id="twinkles" aria-hidden="true"></div>
+                <svg id="gifts" viewBox="0 0 600 760" aria-hidden="true"></svg>
+                <div id="ornaments"></div>
+            </div>
 
-        <!-- CHRISTMAS TREE -->
-        <section class="tree-container">
-
-            <div class="tree-aura"></div>
-
-            <svg id="tree" viewBox="0 0 600 700"
-                 xmlns="http://www.w3.org/2000/svg">
-
-                <defs>
-
-                    <linearGradient id="pine" x1="0" y1="0" x2="1" y2="1">
-                        <stop offset="0%" stop-color="#286c48"/>
-                        <stop offset="45%" stop-color="#105638"/>
-                        <stop offset="100%" stop-color="#052d25"/>
-                    </linearGradient>
-
-                    <linearGradient id="branchLight" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stop-color="#378c59"/>
-                        <stop offset="100%" stop-color="#073b2c"/>
-                    </linearGradient>
-
-                    <radialGradient id="ornamentGold">
-                        <stop offset="0%" stop-color="#fff9dc"/>
-                        <stop offset="35%" stop-color="#f2d18a"/>
-                        <stop offset="75%" stop-color="#bd853c"/>
-                        <stop offset="100%" stop-color="#69411e"/>
-                    </radialGradient>
-
-                    <filter id="softGlow">
-                        <feGaussianBlur stdDeviation="8" result="blur"/>
-                        <feMerge>
-                            <feMergeNode in="blur"/>
-                            <feMergeNode in="SourceGraphic"/>
-                        </feMerge>
-                    </filter>
-
-                </defs>
-
-
-                <!-- STAR: NORMAL GOLD STAR -->
-
-                <g id="starMemory"
-                   class="star-memory"
-                   role="button"
-                   tabindex="0"
-                   aria-label="3. Yılbaşımız sürprizini aç">
-
-                    <circle cx="300" cy="53" r="42"
-                            fill="#ffe6a0"
-                            opacity=".18"
-                            filter="url(#softGlow)"/>
-
-                    <path d="M300 12 L312 40 L342 43
-                             L320 64 L326 94 L300 78
-                             L274 94 L280 64 L258 43
-                             L288 40 Z"
-                          fill="#ffe7ad"
-                          filter="url(#softGlow)"
-                          class="top-star"/>
-
-                </g>
-
-
-                <!-- TREE BODY -->
-
-                <g class="tree-body">
-
-                    <path d="M300 88
-                        L265 155 L280 149
-                        L225 218 L248 210
-                        L180 290 L220 278
-                        L145 370 L205 351
-                        L105 455 L190 430
-                        L80 545 L225 500
-                        L225 590 L375 590
-                        L375 500 L520 545
-                        L410 430 L495 455
-                        L395 351 L455 370
-                        L380 278 L420 290
-                        L352 210 L375 218
-                        L320 149 L335 155 Z"
-                        fill="url(#pine)"/>
-
-
-                    <!-- BRANCH LAYERS -->
-
-                    <path d="M300 105 L235 205 L365 205 Z"
-                          fill="url(#branchLight)"/>
-
-                    <path d="M300 175 L190 290 L410 290 Z"
-                          fill="url(#branchLight)"/>
-
-                    <path d="M300 255 L145 385 L455 385 Z"
-                          fill="url(#branchLight)"/>
-
-                    <path d="M300 350 L105 480 L495 480 Z"
-                          fill="url(#branchLight)"/>
-
-                    <path d="M300 435 L80 555 L520 555 Z"
-                          fill="url(#branchLight)"/>
-
-
-                    <!-- GOLD GARLAND -->
-
-                    <path d="M300 125
-                        C370 155 250 195 300 230
-                        S420 270 300 310
-                        S190 365 300 400
-                        S450 460 300 500
-                        S170 535 300 565"
-                        stroke="#d9b66b"
-                        stroke-width="3"
-                        fill="none"
-                        opacity=".8"/>
-
-
-                    <!-- TREE TRUNK -->
-
-                    <rect x="276" y="565"
-                          width="48" height="92"
-                          rx="4"
-                          fill="#70452e"/>
-
-                </g>
-
-
-                <!-- 10 INTERACTIVE ORNAMENTS -->
-
-                <g id="ornaments"></g>
-
-
-                <!-- TREE GROUND -->
-
-                <ellipse cx="300" cy="658"
-                         rx="175" ry="15"
-                         fill="#e5eee5"
-                         opacity=".12"/>
-
-            </svg>
-
-            <p class="tree-hint">
-                ✧ Bir hatırayı açmak için süsü seç. ✧
-            </p>
-
+            <p class="hint">Bir hatırayı açmak için süse, sürpriz için yıldıza dokun.</p>
+            <p class="progress" id="progress" aria-live="polite"></p>
+            <noscript><p class="hint">Süslerin görünmesi için JavaScript açık olmalı.</p></noscript>
         </section>
 
+        <section class="music" id="music" aria-labelledby="musicTitle">
+            <div class="vinyl" aria-hidden="true"><span>♥</span></div>
+            <div class="music-info">
+                <span class="eyebrow">Şarkımız</span>
+                <h2 id="musicTitle">Tesadüf Aşk</h2>
+                <p>Sertab Erener</p>
+                <div class="music-actions">
+                    <button type="button" class="pill solid" id="playButton" aria-expanded="false">▶&ensp;Dinle</button>
+                    <a class="pill" href="https://youtu.be/oAlnrYoLMaI?si=d41GxltXfcp-EKpG" target="_blank" rel="noopener">YouTube'da aç</a>
+                </div>
+            </div>
+            <div class="player" id="player" hidden></div>
+        </section>
 
-        <!-- FOOTER -->
-
-        <footer class="tree-footer">
-
-            <span class="footer-kicker">
-                ÜÇÜNCÜ YILBAŞIMIZ.
-            </span>
-
+        <footer class="footer">
+            <span class="eyebrow">Üçüncü yılbaşımız</span>
             <h2>Sen. Ben. Biz.</h2>
-
             <p>Nice güzel yılbaşlarına...</p>
-
-            <span class="footer-love">
-                Seni seviyorum. ♥
-            </span>
-
+            <span class="love">Seni seviyorum. ♥</span>
         </footer>
 
     </main>
 
+    <dialog id="memory" aria-labelledby="memoryTitle">
 
-    <!-- MEMORY EXPERIENCE -->
-
-    <section id="memoryExperience"
-             class="memory-experience">
-
-        <div class="memory-background"></div>
-
-
-        <!-- ENVELOPE ANIMATION -->
-
-        <div id="envelopeScene"
-             class="envelope-scene">
-
-            <div class="envelope">
-
-                <div class="envelope-back"></div>
-
-                <div class="envelope-letter"></div>
-
-                <div class="envelope-front"></div>
-
-                <div class="envelope-flap"></div>
-
-                <div class="wax-seal">♥</div>
-
-            </div>
-
-            <p class="envelope-caption">
-                Sana minik bir hatıra...
-            </p>
-
-        </div>
-
-
-        <!-- MEMORY CARD -->
-
-        <article id="memoryCard" class="memory-card">
-
-            <button id="backButton" class="back-button">
-                ← Ağacımıza geri dön
-            </button>
-
-            <span class="memory-label">
-                BİZDEN BİR PARÇA
+        <button type="button" class="envelope-scene" id="envelope" aria-label="Zarfı hemen aç">
+            <span class="envelope">
+                <span class="env-back"></span>
+                <span class="env-paper"></span>
+                <span class="env-front"></span>
+                <span class="env-flap"></span>
+                <span class="seal">♥</span>
             </span>
+            <span class="env-caption">Sana minik bir hatıra...</span>
+        </button>
 
-            <h2 id="memoryTitle">
-                ANIMIZ
-            </h2>
-
-
-            <!-- POLAROID PHOTO -->
-
-            <div class="polaroid">
-
-                <img id="memoryPhoto"
-                     src=""
-                     alt="Anımız">
-
-                <div class="polaroid-caption">
-
-                    <span id="memoryDate"></span>
-
-                    <span class="photo-heart">♥</span>
-
-                </div>
-
+        <article class="card" id="card">
+            <div class="card-bar">
+                <button type="button" class="back" id="backButton">← Ağacımıza geri dön</button>
             </div>
 
+            <span class="card-label">Bizden bir parça</span>
+            <h2 id="memoryTitle"></h2>
+            <p class="feeling" id="memoryFeeling"></p>
 
-            <!-- NORMAL MEMORY LETTER -->
+            <figure class="polaroid">
+                <img id="memoryPhoto" alt="">
+                <figcaption><span id="memoryDate"></span><span class="heart">♥</span></figcaption>
+            </figure>
 
-            <div id="normalLetter" class="letter-paper">
-
-                <div class="letter-top">✦</div>
-
-                <p class="letter-greeting">
-                    Sevgilime,
-                </p>
-
-                <p id="memoryLetter" class="letter-content"></p>
-
-                <p class="letter-signature">
-                    Sonsuz sevgimle ♥
-                </p>
-
+            <div class="letter">
+                <p class="greeting">Sevgilim,</p>
+                <div id="memoryLetter"></div>
+                <p class="signature" id="signature"></p>
             </div>
 
-
-            <!-- SPECIAL STAR LETTER -->
-
-            <div id="specialLetter"
-                 class="special-letter"
-                 hidden>
-
-                <div class="letter-paper">
-
-                    <div class="letter-top">✦</div>
-
-                    <p class="letter-greeting">
-                        Sevgilim,
-                    </p>
-
-                    <p class="letter-content">
-
-                        İki yılbaşı geçti, şimdi üçüncüsündeyiz...
-
-                        Birlikte biriktirdiğimiz anılar,
-                        paylaştığımız gülüşler ve yaşadığımız
-                        her şey için çok mutluyum.
-
-                        Bu kez senden küçük bir şey istiyorum.
-
-                        Bu ağacın son mektubu sana ait olsun.
-                        Bana içinden geçenleri, birlikte
-                        geçirdiğimiz üç yıl hakkında
-                        hissettiklerini ve gelecekte
-                        bizim için kurduğun hayalleri yaz.
-
-                    </p>
-
-
-                    <!-- BOYFRIEND'S WRITING AREA -->
-
-                    <div class="writing-area">
-
-                        <label for="hisLetter">
-                            Bu mektubu sen yaz. ♥
-                        </label>
-
-                        <textarea
-                            id="hisLetter"
-                            placeholder="Bana söylemek istediklerini buraya yaz..."
-                            rows="7">
-                        </textarea>
-
-
-                        <button id="saveLetter" type="button">
-                            Mektubumu kaydet ♥
-                        </button>
-
-                        <p id="saveMessage"
-                           aria-live="polite">
-                        </p>
-
-
-                        <button id="copyLetter" type="button">
-                            Mektubumu kopyala
-                        </button>
-
-                    </div>
-
-
-                    <p class="letter-signature">
-                        Seni dinliyorum. ♥
-                    </p>
-
-                </div>
-
+            <div class="writing" id="writing" hidden>
+                <label for="hisLetter">Bu mektubu sen yaz ♥</label>
+                <textarea id="hisLetter" rows="8" placeholder="Bana söylemek istediklerini buraya yaz..."></textarea>
+                <button type="button" id="saveLetter">Mektubumu kaydet</button>
+                <button type="button" class="ghost" id="copyLetter">Mektubumu kopyala</button>
+                <p id="saveMessage" aria-live="polite"></p>
             </div>
-
         </article>
-
-    </section>
-
+    </dialog>
 
     <script src="script.js"></script>
-
 </body>
 </html>
