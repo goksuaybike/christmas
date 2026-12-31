@@ -12,7 +12,7 @@ const SIGNATURE = "Seni çok seven ben ♥";
 const memories = [
     {
         title: "İlk Yılbaşımız",
-        feeling: "her şeyin başladığı yerden",
+        feeling: "ilk anımız",
         date: "31 Aralık 2024",
         photo: "memory-01.jpeg",
         letter: `İlk yılbaşımızı o zamanki yeni evimde kutlamıştık. Hüseyincan'ı süslemiştim, bir şeyler yemiş, hediyeleşmiştik.
@@ -23,102 +23,106 @@ Belki sen ayrıntıları benden farklı hatırlıyorsundur. Bir gün bana kendi 
     },
     {
         title: "Yanağındaki Yerim",
-        feeling: "sevgi",
-        date: "",
+        feeling: "ikinci yılbaşımız",
+        date: "31 Aralık 2025",
         photo: "memory-02.jpeg",
-        letter: `Şu fotoğrafa bak: sen kameraya bakıyorsun, ben sana.
+        letter: `Senin yanağında yerimi bulduğum ikinci yılbaşımızdı. Bu kez kutlamamızın adresi EspressoLab'di. Birlikte kahve içip tatlı yemiştik.
 
-Galiba çoğu zaman hâlim bu. Herkes başka bir şeyle ilgilenirken benim gözüm sana kayıyor, sonra bir bakmışım yanağındayım.
+Belki dışarıdan bakınca küçücük bir yılbaşı planı gibi görünüyor ama benim için o günün güzelliği tam da buydu. Yanımda sen vardın; kahvemiz, tatlımız ve birlikte geçirdiğimiz birkaç güzel saat...
 
-Seni sevdiğimi her seferinde düzgün cümlelerle söyleyemiyorum. Bazen kolundan tutuyorum, bazen yaslanıyorum, bazen de böyle aniden öpüyorum. Hepsi aynı şeyi söylüyor, sen anla işte.`
+Bir yıl daha seninle bitirmiş olmak, yeni yıla yine yan yana girmek çok güzeldi. Umarım böyle hatırlayacağımız daha nice yılbaşımız olur.`
     },
     {
         title: "Küçük Şeyler",
-        feeling: "küçük mutluluklar",
-        date: "",
+        feeling: "İzmir'de bir Sevgililer Günü",
+        date: "14 Şubat 2026",
         photo: "memory-03.jpeg",
-        letter: `Güneş, ayaküstü yenen bir şeyler, yanımda sen. Bazen bir günün güzel olması için gerçekten bu kadarı yetiyor.
+        letter: `Erasmus'a gitmeden önce beni görmek için İzmir'e gelmiştin. Kordon'da yürümüş, Alsancak'ta yemeğe gitmiştik. Seninle şehri gezmek, uzun uzun konuşmak ve o günü birlikte geçirmek bana çok iyi gelmişti.
 
-Eskiden mutlu günlerin büyük planlarla olacağını sanırdım. Şimdi en çok aradıklarım sıradan olanlar: ne yiyeceğimize karar veremememiz, boş boş yürümemiz, birinin diğerinin tabağından çalması.
+Bir de Sevgililer Günü çiçeklerin vardı... O kadar güzel bir çiçek almıştın ki çok mutlu olmuştum. Yalnız alerjim de bu mutluluğa ortak olmak istemiş olacak; bütün gün hapşırmıştım. Şimdi düşününce hâlâ gülümsüyorum.
 
-Seninle hiçbir şey yapmamak bile bir şey yapmak gibi.`
+O gün bana, bazen en güzel hediyenin birinin seni görmek için kilometrelerce yol gelmesi olduğunu hatırlattın. Çiçek biraz hapşırtmış olabilir ama hatırası hep güzel kaldı.`
     },
     {
         title: "Cebimde Sen",
-        feeling: "özlem",
-        date: "",
+        feeling: "uzaklarda bile yanımda",
+        date: "25 Nisan 2026",
         photo: "memory-04.jpeg",
-        letter: `Telefonumun arkasına dikkatli bak. Orada biz varız.
+        letter: `Erasmus'tayken sen de benimleydin. Telefon kılıfımın arkasında, gittiğim her yere benimle geldin. Hatta düşündüğünden çok daha fazla ülke gezdin.
 
-Yanımda olmadığın zamanlarda elim telefona gidiyor, mesaj var mı diye bakıyorum, sonra o küçük fotoğrafa takılıp kalıyorum. Özlemek böyle bir şeymiş: gün normal akıyor ama aklının bir köşesi hep başka yerde.
+Yeni bir şehirde, bilmediğim bir sokakta ya da güzel bir manzaraya karşı durduğumda bazen seni özlüyordum. O zaman telefonumu çıkarıp kılıfın arkasındaki fotoğrafımıza bakıyordum.
 
-Anlatacak saçma bir şey olduğunda ilk sana söylemek istiyorum. Yanımda yoksan biriktiriyorum, ona göre hazırlıklı ol.`
+Yanımda olamadığın günlerde bile seni küçük bir dokunuşla yanımda taşıyabilmek güzeldi. Bir sürü yer gördüm ama her yerde aklımın bir köşesinde sen vardın.`
     },
     {
         title: "Yan Koltuk",
-        feeling: "gelecek hayalleri",
-        date: "",
+        feeling: "yolun en güzel yanı",
+        date: "17 Temmuz 2026",
         photo: "memory-05.jpeg",
-        letter: `Seninle yolda olma fikrini çok seviyorum. Nereye gittiğimizin o kadar da önemi yok.
+        letter: `Erasmus'tan döndükten sonra beni otogardan çiçekle karşılaman hâlâ aklımda. Beş ayın ardından seni yeniden görmek, sana sarılmak... O an ne kadar özlediğimi bir kez daha anladım.
 
-İleride uzun yollar hayal ediyorum. Şarkıyı kimin seçeceği tartışması, yanlış sapaktan dönmek, camı açıp susmak. Ben uyuyakalırsam da kızmak yok.
+Sonra Muğla yolları başladı. Arabayla gezmek, camdan dışarı bakmak, birlikte bir yerlere yetişmeye çalışmadan yol almak... Yan koltukta sen varken yolun kendisi bile güzel oluyordu.
 
-Bir de gün gelince aynı kapıya dönelim istiyorum. "Seni bırakayım" demek zorunda kalmadığımız, ikimizin de "eve gidiyoruz" dediği bir zaman.`
+O günlerde en sevdiğim şeylerden biri, uzun zamandır hayalini kurduğum o basit şeye yeniden kavuşmaktı: seninle yan yana olmak. İyi ki geldin, iyi ki beni aldın ve iyi ki o yollara birlikte çıktık.`
     },
     {
         title: "Deniz ve Sen",
-        feeling: "huzur",
-        date: "",
+        feeling: "beş ay sonra yeniden",
+        date: "18 Temmuz 2026",
         photo: "memory-06.jpeg",
-        letter: `Kışın ortasında sana biraz yaz göndereyim dedim.
+        letter: `Erasmus'tan döndükten sonra beni tatile götürmüştün. Seni beş ay sonra ilk kez görecektim; otogarda elinde çiçeklerle beni bekliyordun. Sana kavuştuğum o anı unutamam.
 
-Bu fotoğrafa bakınca tuzlu saçlarımı, akşam rengini, omzumun yanındaki seni görüyorum. İçim yavaşlıyor.
+Muğla'da araba kiraladık, birlikte gezdik, yeni yerler gördük. Gecenin bir vakti Marmaris'te denize girmemiz de tatilin en unutulmaz anlarından biri oldu. Biraz spontane, biraz çılgın ama tam da bizim sevdiğimiz gibiydi.
 
-Benim kafam bazen çok gürültülü oluyor, biliyor musun? Senin yanında o sesler kısılıyor. Bunu sen bir şey yapmaya çalışmadan yapıyorsun. Sadece orada ol, yetiyor.`
+Beş ay boyunca biriktirdiğim özlem, o tatilde yerini kahkahalara, sarılmalara ve birlikte geçirdiğimiz güzel günlere bıraktı. Deniz güzeldi ama benim için tatilin en güzel tarafı senin yeniden yanımda olmandı.`
     },
     {
         title: "O Göz Kırpma",
-        feeling: "neşe",
-        date: "",
+        feeling: "yeniden biz",
+        date: "18 Ekim 2026",
         photo: "memory-07.jpeg",
-        letter: `Ben ciddi ciddi poz veriyorum, beyefendi göz kırpıyor.
+        letter: `Ankara'ya Adamlar konserine gitmiştik. O gün bizim için yalnızca güzel bir konser günü değildi; resmen barıştığımız gündü.
 
-İtiraf edeyim, bu hâline bayılıyorum. Moralim bozukken bile bir şekilde güldürüyorsun beni, sonra da hiçbir şey yapmamış gibi bakıyorsun.
+Ne kadar mutlu olduğumu anlatmak zor. Hem yeniden birbirimize kavuştuğumuz için hem de birlikte yaptığımız o küçük kaçamaklar için içim içime sığmıyordu.
 
-Yaşlandığımızda da aynı şeyi yap. Ben yine "bir düzgün dur" diyeyim, sen yine durma. İçten içe güleceğimi ikimiz de biliyoruz.`
+Konserin, yolun, o günün heyecanının hepsi birbirine karışmıştı. Bir süredir özlediğim şeyi yeniden yaşıyordum: seninle plan yapmak, yola çıkmak, gülmek ve günün sonunda yine yan yana olmak.
+
+O fotoğraftaki göz kırpmanı gördükçe o günkü mutluluğum aklıma geliyor. İyi ki o gün yeniden biz olduk.`
     },
     {
         title: "Sana Bakarken",
-        feeling: "hayranlık",
-        date: "",
+        feeling: "birlikte geçen sıradan günler",
+        date: "19 Kasım 2026",
         photo: "memory-08.jpeg",
-        letter: `Kollarını bağlamış, pek ciddi oturuyorsun. Dışarıdan bakan korkar, ben bilirim içindeki yumuşacık adamı.
+        letter: `O aralar her gün görüşmek istiyordun. Bunu bilmek beni öyle mutlu ediyordu ki... Birlikte geçirebildiğimiz zamanların kıymetini daha çok hissediyordum.
 
-Sana pek söylemediğim şeyler var. Bir şeyi anlatırken kendini kaptırmanı seviyorum. Düşünürken dalıp gitmeni seviyorum. Yorgunken bile beni dinlemeye çalışmanı çok seviyorum.
+Bazen sevgili gibi, bazen iki yakın arkadaş gibi takılıyorduk. Birlikte gülüyor, konuşuyor, ders çalışıyorduk. Her anın özel bir plana dönüşmesine gerek yoktu; aynı ortamda olmak bile yetiyordu.
 
-Kendinden şüphe ettiğin bir gün olursa bu mektubu aç. Ben seni yakından gördüm ve gördüğüm insanla gurur duyuyorum.`
+Sanırım en sevdiğim şeylerden biri de bu: seninle yalnızca özel günleri değil, sıradan günleri de paylaşabilmek. Birlikte geçirdiğimiz o küçük zamanlar benim için düşündüğünden çok daha değerli.`
     },
     {
         title: "Bizim Ağacımız",
-        feeling: "bir gün, bir ev",
-        date: "",
+        feeling: "ilk sinemamız",
+        date: "6 Aralık 2026",
         photo: "memory-09.jpeg",
-        letter: `Kocaman süslü bir ağaç, ışıklar, küçük kulübeler. Güzel tabii. Ama benim aklımdaki daha mütevazı.
+        letter: `O gün arkadaşlarınla sinemaya gitmiştik. Belki sıradan bir sinema planıydı ama bizim için bir ilki vardı: birlikte ilk kez sinemaya gitmiştik.
 
-Bir köşede biraz yamuk duran kendi ağacımız. Her yıl bir tane yeni süs alalım, o yıl ne yaşadıysak onu hatırlatsın. Yıllar geçtikçe dallar dolsun, hangisini ne zaman aldığımızı tartışalım.
+Yan yana oturup filmi izlediğimiz o günü şimdi bu ağacın süslerinden birine dönüştürdüm. Çünkü bazen bir anının özel olması için büyük bir şey yaşanması gerekmiyor. İlk kez yaptığımız küçücük bir şey bile yıllar sonra hatırlayınca yüzümüzü güldürebiliyor.
 
-Şimdilik ağacımız bu sayfada. İlk süslerini ben astım, gerisini beraber asarız.`
+Bu da bizim ilklerimizden biri olarak burada kalsın. Daha izleyeceğimiz çok film, birlikte biriktireceğimiz çok anı olsun.`
     },
     {
         title: "Beraber Büyümek",
-        feeling: "güven",
-        date: "",
+        feeling: "tanıdık bir mutluluk",
+        date: "11 Aralık 2026",
         photo: "memory-10.jpeg",
-        letter: `Her günümüz bulutsuz olmayacak. Yorulacağız, yanlış anlayacağız, bazen ikimiz de haklı olduğumuzdan çok emin olacağız.
+        letter: `O gün beni yurttan almaya gelmiştin. Bir anda kendimi yeniden birinci sınıftaymışım gibi hissettim; çünkü o zamanlar da böyle yapardın. Aradan zaman geçmişti ama o tanıdık his hiç değişmemişti.
 
-Benim istediğim kusursuz bir ilişki değil. Kırıldığımızda konuşabilen, özür dileyebilen, ertesi gün biraz daha iyisini deneyen iki insan olalım.
+Birlikte kahve içtik, sonra bilardo oynamaya gittik. Çok büyük bir planımız yoktu ama gün o kadar güzeldi ki eve dönerken yüzümde kocaman bir gülümseme vardı.
 
-Sen değişeceksin, ben de değişeceğim. Yeni hâllerimizi de merak edelim, tanıyalım, sevelim. Ben bu yolu seninle yürümek istiyorum.`
+Büyümek, değişmek, başka günlerden geçmek... Bütün bunların arasında bazı şeylerin aynı kalması çok güzel. Mesela senin gelip beni yurttan alman ve benim o an yine ilk günlerdeki kadar mutlu olmam.
+
+Seninle böyle nice sıradan ama benim için çok özel günlere.`
     }
 ];
 
@@ -372,10 +376,10 @@ function drawGifts() {
 
 /* [x, y] — 600x760 sahne koordinatı. 1. anı en altta, 10. anı tepede. */
 const positions = [
-    [172, 540], [268, 520], [356, 558], [438, 524],
-    [212, 420], [308, 434], [398, 418],
-    [252, 312], [352, 318],
-    [300, 212]
+    [155, 570], [300, 585], [445, 555],
+    [430, 450], [300, 430], [160, 450],
+    [180, 335], [300, 315], [420, 335],
+    [300, 205]
 ];
 
 const cap = `<rect x="25" y="7" width="10" height="9" rx="2" fill="#d9bd7c"/>
@@ -427,8 +431,10 @@ const allMemories = [...memories, starMemory];
 const opened = new Set((store.get(READ_KEY) || "").split(",").filter(Boolean));
 
 function updateProgress() {
+    const progress = $("progress");
+    if (!progress) return;
     const count = opened.size;
-    $("progress").textContent = count === allMemories.length
+    progress.textContent = count === allMemories.length
         ? "Bütün mektuplar açıldı ♥"
         : `${count} / ${allMemories.length} mektup açıldı`;
 }
